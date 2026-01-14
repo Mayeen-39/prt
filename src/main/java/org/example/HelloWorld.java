@@ -7,12 +7,15 @@ public class HelloWorld {
         methodB();
     }
 
+
     static void methodA() {
-        System.out.println("Hello world!");
+        System.out.println("Hello from branchA!");
+        System.out.println("Szia vilag!");
     }
+
 
     static void methodB() {
         System.out.println("Bye from branchB!");
     }
 }
-}
+
