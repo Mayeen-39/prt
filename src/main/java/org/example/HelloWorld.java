@@ -12,6 +12,7 @@ public class HelloWorld {
     }
 
     static void methodB() {
-        System.out.println("Bye!");
+        System.out.println("Bye from branchB!");
     }
+}
 }
